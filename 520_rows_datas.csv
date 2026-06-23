@@ -1,0 +1,521 @@
+Date,Order ID,Store,City,Rep ID,Product,Category,Units,Unit Price,Revenue,Discount %
+2026-05-21,O1058,Aeon Mall,Sihanouk Ville,R002,Phone,Mobile,2,1300,2600,
+2026-05-14,O1017,Aeon Mall,PP,R002,Monitor,Computing,5,80,400,0.15
+2026-05-08,O1230,Riverside,Siem Reap,R002,Keyboard,Accessories,4,500,2000,0.0
+2026-05-03,O1195,Aeon Mall,siem reap,R005,Tablet,Mobile,1,1300,1300,0.0
+2026-05-18,O1151,Night Market,Sihanouk Ville,R005,Phone,Mobile,1,80,80,0.05
+2026-05-28,O1052,Central Market,SiemReap,R006,Tablet,Mobile,2,500,1000,0.0
+2026-05-20,O1088,Riverside,Sihanouk,R002,Headphones,Accessories,4,500,2000,0.1
+2026-05-27,O1029,Lucky Market,Phnom penh,R004,Tablet,Mobile,1,300,300,0.05
+2026-05-21,O1256,Central Market,SNV,R002,Tablet,Mobile,2,300,600,0.15
+2026-05-29,O1299,Central Market,SR,R002,Monitor,Computing,4,80,320,0.05
+2026-05-26,O1217,Riverside,PhnomPenh,R004,Monitor,Computing,4,1200,4800,0.0
+2026-05-22,O1275,Pub Street,Sihanouk Ville,R001,Tablet,Mobile,4,300,1200,0.1
+2026-05-17,O1092,Riverside,Phnom penh,R006,Monitor,Computing,5,300,1500,
+2026-05-30,O1001,Riverside,SiemReap,R001,Laptop,Computing,3,500,1500,0.0
+2026-05-03,O1249,Aeon Mall,Sihanouk,R002,Keyboard,Accessories,4,1200,4800,0.05
+2026-05-30,O1277,Night Market,Sihanouk,R006,Tablet,Mobile,4,1300,5200,0.0
+2026-05-08,O1116,Aeon Mall,Siem Reap,R005,Monitor,Computing,2,1200,2400,0.05
+2026-05-03,O1017,Pub Street,PP,R003,Keyboard,Accessories,4,300,1200,
+2026-05-16,O1125,Central Market,SR,R001,Laptop,Computing,4,500,2000,0.0
+2026-05-02,O1207,Night Market,Siem Reap,R002,Phone,Mobile,2,1200,2400,0.05
+2026-05-28,O1039,Central Market,Sihanoukville,R001,Keyboard,Accessories,5,80,400,0.05
+2026-05-14,O1249,Central Market,PhnomPenh,R001,Phone,Mobile,4,80,320,0.15
+2026-05-10,O1217,Night Market,SNV,R002,Phone,Mobile,3,300,900,0.1
+2026-05-02,O1026,Riverside,SR,R001,Monitor,Computing,1,300,300,0.15
+2026-05-04,O1292,Lucky Market,Sihanoukville,R005,Laptop,Computing,4,1300,5200,0.05
+2026-05-22,O1161,Lucky Market,SiemReap,R002,Keyboard,Accessories,3,520,1560,0.15
+2026-05-20,O1289,Aeon Mall,PP,R005,Tablet,Mobile,2,500,1000,0.05
+2026-05-15,O1279,Night Market,Siem Reap,R006,Monitor,Computing,3,1300,3900,0.0
+2026-05-24,O1284,Lucky Market,siem reap,R005,Phone,Mobile,3,300,900,0.1
+2026-05-29,O1027,Aeon Mall,SNV,R003,Laptop,Computing,1,500,500,0.15
+2026-05-18,O1219,Riverside,Phnom Penh,R001,Keyboard,Accessories,2,1200,,0.15
+2026-05-05,O1022,Pub Street,Siem Reap,R003,Phone,Mobile,2,1300,2600,0.15
+2026-05-20,O1080,Lucky Market,PP,R004,Laptop,Computing,2,1300,2600,0.05
+2026-05-09,O1082,Night Market,PhnomPenh,R001,Headphones,Accessories,2,300,600,0.05
+2026-05-08,O1013,Night Market,PhnomPenh,R003,Tablet,Mobile,1,500,500,
+2026-05-11,O1015,Aeon Mall,SR,R005,Tablet,Mobile,1,80,80,0.15
+2026-05-20,O1262,Aeon Mall,SR,R003,Laptop,Computing,4,80,320,0.05
+2026-05-12,O1221,Aeon Mall,Sihanouk Ville,R005,Tablet,Mobile,1,1300,1300,0.1
+2026-05-13,O1152,Riverside,PP,R004,Keyboard,Accessories,4,1300,5200,0.15
+2026-05-18,O1001,Pub Street,SR,R004,Monitor,Computing,5,1300,6500,
+2026-05-16,O1087,Night Market,Phnom penh,R005,Keyboard,Accessories,5,500,2500,0.1
+2026-05-08,O1102,Lucky Market,Phnom Penh,R002,Headphones,Accessories,5,80,400,0.15
+2026-05-16,O1205,Lucky Market,Phnom Penh,R001,Headphones,Accessories,2,300,600,
+2026-05-08,O1063,Central Market,PhnomPenh,R006,Monitor,Computing,5,1200,6000,
+2026-05-14,O1281,Central Market,PhnomPenh,R004,Tablet,Mobile,2,1300,2600,0.05
+2026-05-09,O1226,Aeon Mall,Sihanouk Ville,R002,Tablet,Mobile,3,500,1500,0.15
+2026-05-23,O1079,Night Market,Phnom Penh,R004,Headphones,Accessories,3,1200,3600,0.15
+2026-05-29,O1300,Night Market,PhnomPenh,R004,Laptop,Computing,3,500,1500,0.15
+2026-05-18,O1280,Riverside,PhnomPenh,R002,Tablet,Mobile,4,520,,0.15
+2026-05-24,O1085,Central Market,Phnom Penh,R004,Monitor,Computing,5,1300,,0.15
+2026-05-06,O1026,Pub Street,siem reap,R002,Headphones,Accessories,3,500,1500,0.15
+2026-05-09,O1042,Central Market,Phnom Penh,R003,Phone,Mobile,1,1300,,0.0
+2026-05-20,O1079,Lucky Market,PhnomPenh,R006,Laptop,Computing,5,300,1500,
+2026-05-20,O1059,Lucky Market,Siem Reap,R005,Laptop,Computing,3,1200,3600,0.05
+2026-05-03,O1125,Aeon Mall,Sihanouk Ville,R006,Monitor,Computing,1,1200,1200,0.1
+2026-05-03,O1260,Night Market,Siem Reap,R004,Headphones,Accessories,1,520,520,0.05
+2026-05-14,O1091,Night Market,Sihanouk Ville,R005,Monitor,Computing,4,520,2080,0.05
+2026-05-27,O1045,Pub Street,SR,R004,Monitor,Computing,5,1300,65000,0.05
+2026-05-16,O1109,Pub Street,siem reap,R003,Monitor,Computing,3,1200,,0.15
+2026-05-16,O1285,Lucky Market,SNV,R006,Keyboard,Accessories,4,520,2080,0.05
+2026-05-10,O1298,Pub Street,siem reap,R004,Keyboard,Accessories,5,500,2500,0.05
+2026-05-04,O1099,Pub Street,PP,R002,Phone,Mobile,4,500,2000,0.1
+2026-05-04,O1100,Pub Street,Phnom penh,R002,Tablet,Mobile,1,1300,1300,
+2026-05-10,O1065,Night Market,Siem Reap,R001,Monitor,Computing,3,520,1560,0.1
+2026-05-28,O1245,Aeon Mall,PhnomPenh,R004,Laptop,Computing,5,1300,6500,0.1
+2026-05-03,O1128,Aeon Mall,SNV,R005,Monitor,Computing,5,300,1500,0.1
+2026-05-28,O1220,Pub Street,Sihanoukville,R005,Keyboard,Accessories,1,300,300,0.05
+2026-05-06,O1283,Aeon Mall,Phnom Penh,R004,Headphones,Accessories,5,520,2600,0.15
+2026-05-03,O1120,Pub Street,Sihanouk,R004,Laptop,Computing,5,300,1500,0.0
+2026-05-02,O1085,Pub Street,Sihanouk Ville,R004,Laptop,Computing,4,1300,5200,
+2026-05-16,O1225,Aeon Mall,Sihanoukville,R004,Keyboard,Accessories,3,1200,3600,
+2026-05-19,O1011,Night Market,Siem Reap,R002,Headphones,Accessories,5,1300,6500,0.15
+2026-05-21,O1252,Aeon Mall,siem reap,R004,Tablet,Mobile,3,1300,3900,0.15
+2026-05-10,O1206,Riverside,PhnomPenh,R001,Tablet,Mobile,3,500,1500,0.0
+2026-05-22,O1278,Central Market,Siem Reap,R002,Monitor,Computing,3,1200,3600,0.05
+2026-05-09,O1282,Lucky Market,SiemReap,R006,Headphones,Accessories,1,80,80,0.05
+2026-05-10,O1283,Aeon Mall,SNV,R001,Phone,Mobile,1,520,520,0.1
+2026-05-17,O1140,Central Market,SiemReap,R002,Headphones,Accessories,5,300,1500,0.05
+2026-05-28,O1036,Pub Street,siem reap,R005,Tablet,Mobile,1,500,500,0.15
+2026-05-28,O1077,Central Market,SNV,R003,Tablet,Mobile,5,1200,6000,0.05
+2026-05-19,O1197,Lucky Market,Siem Reap,R003,Keyboard,Accessories,4,1300,5200,0.05
+2026-05-16,O1019,Lucky Market,Sihanouk Ville,R001,Headphones,Accessories,1,1200,12000,0.05
+2026-05-03,O1241,Pub Street,SiemReap,R006,Laptop,Computing,3,1300,3900,0.15
+2026-05-28,O1278,Aeon Mall,Sihanoukville,R002,Keyboard,Accessories,3,300,900,0.0
+2026-05-15,O1086,Night Market,Siem Reap,R001,Tablet,Mobile,1,500,500,0.15
+2026-05-19,O1093,Lucky Market,Phnom Penh,R005,Headphones,Accessories,5,1300,6500,0.15
+2026-05-21,O1131,Central Market,Siem Reap,R004,Tablet,Mobile,5,300,1500,0.1
+2026-05-21,O1218,Night Market,SiemReap,R003,Phone,Mobile,4,520,2080,0.1
+2026-05-23,O1152,Aeon Mall,SNV,R003,Laptop,Computing,5,1300,6500,0.15
+2026-05-27,O1147,Lucky Market,Sihanouk Ville,R002,Keyboard,Accessories,2,1200,2400,0.05
+2026-05-21,O1050,Night Market,Sihanoukville,R003,Headphones,Accessories,1,1200,1200,0.1
+2026-05-24,O1213,Lucky Market,PP,R005,Tablet,Mobile,5,1200,6000,0.15
+2026-05-26,O1152,Night Market,Siem Reap,R004,Laptop,Computing,2,300,600,
+2026-05-12,O1047,Central Market,Phnom penh,R005,Laptop,Computing,4,500,2000,0.1
+2026-05-04,O1120,Central Market,Phnom penh,R005,Phone,Mobile,1,1300,1300,0.15
+2026-05-04,O1072,Aeon Mall,Phnom penh,R004,Laptop,Computing,1,300,300,
+2026-05-14,O1080,Central Market,Sihanoukville,R004,Monitor,Computing,4,500,,0.05
+2026-05-28,O1186,Aeon Mall,Sihanouk Ville,R005,Keyboard,Accessories,3,80,240,0.15
+2026-05-03,O1109,Night Market,Sihanoukville,R001,Tablet,Mobile,2,300,600,
+2026-05-07,O1111,Lucky Market,SR,R005,Laptop,Computing,3,300,900,0.0
+2026-05-22,O1014,Lucky Market,Phnom penh,R002,Monitor,Computing,3,80,240,
+2026-05-04,O1033,Central Market,siem reap,R005,Monitor,Computing,1,520,520,
+2026-05-10,O1235,Night Market,Phnom Penh,R004,Headphones,Accessories,4,1300,5200,0.0
+2026-05-11,O1076,Aeon Mall,Phnom penh,R005,Keyboard,Accessories,5,1200,6000,0.1
+2026-05-15,O1259,Riverside,Siem Reap,R006,Laptop,Computing,5,1300,6500,0.15
+2026-05-11,O1233,Central Market,Siem Reap,R003,Headphones,Accessories,3,1300,3900,0.15
+2026-05-03,O1047,Aeon Mall,PhnomPenh,R001,Keyboard,Accessories,3,300,900,0.1
+2026-05-22,O1063,Central Market,SiemReap,R006,Laptop,Computing,3,1200,3600,0.05
+2026-05-22,O1247,Lucky Market,Phnom penh,R005,Tablet,Mobile,1,500,500,
+2026-05-20,O1286,Aeon Mall,Sihanouk Ville,R001,Phone,Mobile,3,1300,3900,0.05
+2026-05-28,O1074,Riverside,SNV,R001,Phone,Mobile,1,80,80,0.1
+2026-05-06,O1190,Pub Street,Sihanouk Ville,R005,Monitor,Computing,1,80,80,0.0
+2026-05-09,O1227,Night Market,SiemReap,R005,Headphones,Accessories,4,500,2000,0.0
+2026-05-10,O1250,Riverside,Sihanouk Ville,R001,Phone,Mobile,4,1200,4800,0.05
+2026-05-25,O1131,Pub Street,Siem Reap,R001,Headphones,Accessories,4,300,1200,
+2026-05-27,O1182,Aeon Mall,Siem Reap,R004,Laptop,Computing,4,80,320,0.15
+2026-05-10,O1059,Central Market,Phnom penh,R002,Monitor,Computing,4,1300,5200,0.05
+2026-05-14,O1206,Riverside,PhnomPenh,R003,Keyboard,Accessories,3,300,900,0.0
+2026-05-17,O1262,Lucky Market,siem reap,R006,Keyboard,Accessories,2,300,600,0.05
+2026-05-25,O1039,Lucky Market,SNV,R004,Monitor,Computing,5,520,2600,
+2026-05-11,O1162,Lucky Market,Siem Reap,R004,Headphones,Accessories,3,500,1500,0.15
+2026-05-15,O1020,Aeon Mall,siem reap,R001,Keyboard,Accessories,1,1200,1200,0.0
+2026-05-15,O1293,Night Market,Phnom penh,R005,Headphones,Accessories,5,300,1500,0.1
+2026-05-23,O1044,Riverside,Sihanouk,R001,Phone,Mobile,4,520,2080,0.1
+2026-05-13,O1210,Pub Street,Sihanoukville,R006,Keyboard,Accessories,3,80,240,0.1
+2026-05-24,O1077,Pub Street,PP,R003,Tablet,Mobile,4,300,1200,0.15
+2026-05-21,O1169,Lucky Market,Sihanoukville,R006,Keyboard,Accessories,4,1200,4800,0.05
+2026-05-11,O1249,Lucky Market,PP,R002,Laptop,Computing,3,80,240,
+2026-05-02,O1173,Riverside,PhnomPenh,R002,Phone,Mobile,2,1300,2600,0.15
+2026-05-02,O1211,Pub Street,Sihanouk,R004,Monitor,Computing,3,1300,3900,0.15
+2026-05-29,O1100,Pub Street,SNV,R004,Tablet,Mobile,4,1200,4800,
+2026-05-05,O1129,Aeon Mall,SNV,R003,Monitor,Computing,1,1300,1300,0.05
+2026-05-09,O1231,Riverside,PhnomPenh,R001,Phone,Mobile,4,500,2000,0.1
+2026-05-08,O1198,Aeon Mall,SR,R001,Tablet,Mobile,1,1300,1300,0.1
+2026-05-30,O1242,Night Market,PhnomPenh,R004,Monitor,Computing,1,80,,
+2026-05-17,O1217,Aeon Mall,SR,R003,Laptop,Computing,1,300,300,0.0
+2026-05-27,O1256,Riverside,Sihanoukville,R006,Monitor,Computing,5,300,-1500,0.1
+2026-05-08,O1293,Central Market,Phnom Penh,R005,Tablet,Mobile,1,1200,1200,0.0
+2026-05-13,O1241,Aeon Mall,SNV,R003,Tablet,Mobile,1,500,500,0.0
+2026-05-25,O1298,Night Market,SR,R001,Tablet,Mobile,5,500,2500,0.15
+2026-05-23,O1246,Night Market,PP,R001,Keyboard,Accessories,4,80,320,0.0
+2026-05-11,O1159,Riverside,SiemReap,R003,Laptop,Computing,2,500,1000,0.1
+2026-05-09,O1064,Pub Street,SiemReap,R006,Headphones,Accessories,4,500,2000,
+2026-05-09,O1043,Night Market,Siem Reap,R004,Monitor,Computing,2,1200,2400,0.1
+2026-05-10,O1229,Riverside,SNV,R002,Keyboard,Accessories,4,500,2000,
+2026-05-14,O1141,Night Market,Phnom Penh,R006,Keyboard,Accessories,4,500,2000,0.0
+2026-05-05,O1225,Aeon Mall,Phnom Penh,R002,Keyboard,Accessories,3,500,1500,0.15
+2026-05-12,O1191,Central Market,PP,R005,Tablet,Mobile,4,500,2000,0.05
+2026-05-16,O1266,Central Market,Sihanoukville,R003,Tablet,Mobile,4,300,1200,0.15
+2026-05-07,O1063,Lucky Market,PhnomPenh,R002,Keyboard,Accessories,4,80,320,0.1
+2026-05-23,O1034,Riverside,Sihanouk Ville,R003,Phone,Mobile,2,500,1000,0.05
+2026-05-08,O1253,Aeon Mall,siem reap,R004,Monitor,Computing,2,1200,2400,0.15
+2026-05-17,O1211,Central Market,Sihanoukville,R002,Tablet,Mobile,1,520,520,
+2026-05-21,O1094,Lucky Market,Siem Reap,R001,Monitor,Computing,2,500,1000,0.1
+2026-05-17,O1146,Aeon Mall,SR,R006,Monitor,Computing,3,300,900,0.05
+2026-05-19,O1298,Lucky Market,Phnom penh,R005,Laptop,Computing,1,80,,0.05
+2026-05-25,O1293,Central Market,Sihanoukville,R004,Keyboard,Accessories,5,500,2500,0.15
+2026-05-10,O1233,Aeon Mall,Sihanoukville,R002,Headphones,Accessories,4,520,2080,0.1
+2026-05-24,O1177,Central Market,Phnom penh,R005,Monitor,Computing,1,500,500,0.05
+2026-05-04,O1026,Pub Street,SiemReap,R002,Phone,Mobile,3,1200,3600,
+2026-05-15,O1256,Pub Street,Siem Reap,R001,Headphones,Accessories,5,520,2600,0.0
+2026-05-10,O1254,Riverside,SNV,R003,Monitor,Computing,1,80,80,0.15
+2026-05-12,O1024,Central Market,PP,R003,Monitor,Computing,3,80,240,
+2026-05-22,O1061,Lucky Market,PhnomPenh,R003,Tablet,Mobile,5,500,2500,
+2026-05-02,O1024,Aeon Mall,Phnom penh,R004,Monitor,Computing,4,300,1200,
+2026-05-11,O1084,Central Market,Sihanouk Ville,R005,Tablet,Mobile,5,1200,6000,0.0
+2026-05-12,O1170,Night Market,PhnomPenh,R005,Tablet,Mobile,1,1200,1200,
+2026-05-19,O1117,Night Market,PhnomPenh,R002,Monitor,Computing,5,520,2600,0.0
+2026-05-07,O1010,Central Market,SiemReap,R002,Headphones,Accessories,2,520,1040,0.0
+2026-05-23,O1071,Riverside,Phnom penh,R006,Headphones,Accessories,5,520,2600,0.1
+2026-05-18,O1182,Night Market,Sihanouk Ville,R005,Headphones,Accessories,2,300,600,0.1
+2026-05-25,O1148,Night Market,PhnomPenh,R003,Headphones,Accessories,3,1200,3600,0.0
+2026-05-19,O1279,Central Market,siem reap,R002,Tablet,Mobile,1,500,500,0.1
+2026-05-24,O1246,Lucky Market,Phnom penh,R005,Keyboard,Accessories,3,300,900,0.0
+2026-05-22,O1272,Lucky Market,Sihanouk,R001,Laptop,Computing,4,500,2000,0.0
+2026-05-18,O1081,Central Market,SNV,R004,Keyboard,Accessories,2,500,1000,0.0
+2026-05-21,O1294,Lucky Market,Sihanoukville,R002,Headphones,Accessories,2,80,160,0.1
+2026-05-29,O1020,Aeon Mall,Siem Reap,R003,Tablet,Mobile,4,1300,5200,
+2026-05-15,O1140,Lucky Market,Phnom penh,R002,Keyboard,Accessories,4,1300,5200,0.1
+2026-05-19,O1099,Lucky Market,SNV,R004,Monitor,Computing,3,80,240,0.15
+2026-05-11,O1128,Aeon Mall,SiemReap,R002,Headphones,Accessories,3,500,-1500,0.1
+2026-05-23,O1121,Aeon Mall,Sihanoukville,R004,Tablet,Mobile,2,520,1040,0.1
+2026-05-23,O1061,Night Market,siem reap,R005,Phone,Mobile,2,300,600,0.1
+2026-05-14,O1282,Central Market,Sihanouk,R002,Keyboard,Accessories,5,80,400,
+2026-05-04,O1032,Riverside,Sihanouk,R005,Monitor,Computing,2,300,600,0.05
+2026-05-23,O1299,Central Market,PhnomPenh,R001,Headphones,Accessories,2,1200,2400,0.1
+2026-05-24,O1012,Central Market,Siem Reap,R006,Phone,Mobile,5,80,,0.0
+2026-05-30,O1036,Central Market,Phnom penh,R004,Phone,Mobile,2,1300,2600,0.15
+2026-05-15,O1194,Central Market,PP,R006,Tablet,Mobile,1,300,300,0.05
+2026-05-27,O1002,Aeon Mall,SiemReap,R006,Keyboard,Accessories,5,520,2600,0.1
+2026-05-05,O1142,Lucky Market,Sihanoukville,R001,Keyboard,Accessories,4,1200,-4800,0.05
+2026-05-03,O1052,Riverside,PhnomPenh,R005,Keyboard,Accessories,1,300,300,0.05
+2026-05-25,O1029,Lucky Market,Sihanouk Ville,R002,Keyboard,Accessories,5,500,2500,0.05
+2026-05-10,O1074,Night Market,Sihanouk,R004,Tablet,Mobile,3,80,240,0.05
+2026-05-21,O1219,Riverside,Siem Reap,R003,Keyboard,Accessories,4,1200,4800,0.15
+2026-05-06,O1276,Central Market,PP,R003,Keyboard,Accessories,2,520,1040,
+2026-05-17,O1069,Central Market,Phnom penh,R002,Tablet,Mobile,1,520,520,0.05
+2026-05-02,O1138,Central Market,Sihanoukville,R001,Phone,Mobile,5,1300,6500,0.1
+2026-05-10,O1008,Lucky Market,Phnom Penh,R006,Headphones,Accessories,2,1300,2600,
+2026-05-11,O1145,Central Market,siem reap,R003,Tablet,Mobile,3,1200,3600,0.15
+2026-05-25,O1164,Lucky Market,siem reap,R004,Laptop,Computing,5,300,15000,
+2026-05-19,O1214,Pub Street,PP,R003,Phone,Mobile,4,1200,4800,0.1
+2026-05-09,O1251,Night Market,SNV,R004,Phone,Mobile,3,300,900,
+2026-05-21,O1031,Riverside,Phnom Penh,R006,Laptop,Computing,1,520,520,0.05
+2026-05-01,O1112,Riverside,siem reap,R001,Monitor,Computing,5,520,26000,0.15
+2026-05-01,O1009,Riverside,Sihanouk Ville,R005,Tablet,Mobile,1,1200,1200,0.05
+2026-05-04,O1050,Riverside,PP,R002,Monitor,Computing,5,500,2500,0.1
+2026-05-13,O1236,Riverside,PP,R003,Keyboard,Accessories,1,1300,1300,0.15
+2026-05-13,O1194,Riverside,Siem Reap,R006,Laptop,Computing,2,80,160,
+2026-05-28,O1049,Riverside,PP,R002,Keyboard,Accessories,5,520,2600,0.1
+2026-05-29,O1279,Riverside,Sihanoukville,R002,Tablet,Mobile,1,300,300,0.15
+2026-05-30,O1040,Pub Street,PP,R005,Headphones,Accessories,5,500,2500,0.0
+2026-05-17,O1178,Aeon Mall,PhnomPenh,R002,Laptop,Computing,3,1200,3600,0.1
+2026-05-01,O1140,Central Market,SR,R003,Monitor,Computing,4,520,2080,
+2026-05-10,O1127,Night Market,Phnom Penh,R003,Phone,Mobile,4,1300,5200,0.1
+2026-05-04,O1047,Aeon Mall,SiemReap,R003,Tablet,Mobile,1,300,300,
+2026-05-14,O1053,Aeon Mall,Phnom penh,R005,Laptop,Computing,5,1200,-6000,0.15
+2026-05-13,O1044,Night Market,Sihanouk,R005,Monitor,Computing,2,1300,2600,0.15
+2026-05-05,O1033,Lucky Market,siem reap,R004,Tablet,Mobile,4,80,320,0.15
+2026-05-20,O1101,Central Market,PP,R003,Laptop,Computing,4,500,2000,0.15
+2026-05-11,O1221,Night Market,Sihanouk,R003,Tablet,Mobile,5,1300,6500,0.1
+2026-05-10,O1252,Riverside,Phnom penh,R004,Tablet,Mobile,4,500,2000,
+2026-05-06,O1282,Aeon Mall,SNV,R006,Phone,Mobile,4,500,2000,0.15
+2026-05-22,O1256,Lucky Market,Sihanouk Ville,R002,Tablet,Mobile,2,1300,2600,
+2026-05-16,O1299,Central Market,SNV,R005,Laptop,Computing,3,1300,3900,0.0
+2026-05-04,O1128,Night Market,Sihanouk Ville,R002,Keyboard,Accessories,5,80,400,0.1
+2026-05-26,O1221,Aeon Mall,Phnom Penh,R003,Phone,Mobile,5,1300,6500,0.15
+2026-05-12,O1201,Central Market,Sihanouk,R003,Laptop,Computing,4,80,320,0.05
+2026-05-12,O1160,Pub Street,SR,R005,Headphones,Accessories,3,520,1560,0.0
+2026-05-10,O1023,Night Market,Phnom Penh,R003,Keyboard,Accessories,1,1300,1300,
+2026-05-06,O1283,Lucky Market,SiemReap,R004,Phone,Mobile,4,1300,5200,0.0
+2026-05-24,O1102,Central Market,SNV,R004,Laptop,Computing,2,300,600,
+2026-05-04,O1275,Lucky Market,siem reap,R002,Headphones,Accessories,1,500,500,0.1
+2026-05-20,O1199,Riverside,Siem Reap,R003,Tablet,Mobile,4,1200,4800,
+2026-05-19,O1044,Night Market,Phnom penh,R001,Phone,Mobile,3,80,240,0.15
+2026-05-20,O1071,Riverside,SiemReap,R002,Headphones,Accessories,5,1300,6500,0.05
+2026-05-16,O1148,Lucky Market,Phnom penh,R004,Monitor,Computing,1,500,500,0.15
+2026-05-18,O1259,Night Market,SiemReap,R006,Headphones,Accessories,4,1300,5200,0.0
+2026-05-26,O1113,Pub Street,Phnom penh,R002,Monitor,Computing,3,300,900,0.15
+2026-05-18,O1262,Aeon Mall,Sihanoukville,R003,Monitor,Computing,3,1200,3600,
+2026-05-07,O1218,Aeon Mall,Sihanouk,R003,Laptop,Computing,4,500,2000,0.0
+2026-05-25,O1122,Lucky Market,Sihanouk Ville,R006,Monitor,Computing,4,300,1200,0.0
+2026-05-19,O1180,Riverside,SR,R003,Keyboard,Accessories,3,500,1500,0.0
+2026-05-05,O1211,Aeon Mall,SR,R006,Phone,Mobile,2,300,600,0.15
+2026-05-16,O1073,Riverside,Sihanouk Ville,R006,Headphones,Accessories,4,520,2080,0.15
+2026-05-17,O1143,Night Market,SiemReap,R004,Tablet,Mobile,5,80,400,0.15
+2026-05-21,O1184,Aeon Mall,SNV,R002,Headphones,Accessories,2,520,1040,
+2026-05-05,O1290,Central Market,Siem Reap,R001,Laptop,Computing,4,80,320,0.0
+2026-05-14,O1104,Night Market,Phnom penh,R002,Tablet,Mobile,1,1300,1300,0.05
+2026-05-02,O1203,Night Market,SR,R004,Keyboard,Accessories,1,1300,1300,
+2026-05-08,O1266,Night Market,Siem Reap,R001,Keyboard,Accessories,3,80,240,0.0
+2026-05-08,O1197,Aeon Mall,Sihanoukville,R001,Tablet,Mobile,3,500,1500,0.05
+2026-05-21,O1074,Aeon Mall,Sihanoukville,R005,Keyboard,Accessories,2,520,1040,0.15
+2026-05-20,O1227,Lucky Market,Phnom Penh,R002,Laptop,Computing,5,1300,6500,0.05
+2026-05-08,O1142,Night Market,PP,R005,Monitor,Computing,5,1300,6500,0.1
+2026-05-07,O1266,Riverside,Sihanouk,R006,Headphones,Accessories,3,1300,3900,0.15
+2026-05-13,O1058,Lucky Market,Siem Reap,R005,Laptop,Computing,3,500,1500,0.1
+2026-05-18,O1089,Central Market,Phnom Penh,R005,Laptop,Computing,1,500,500,0.15
+2026-05-17,O1147,Night Market,SNV,R004,Keyboard,Accessories,4,80,320,0.0
+2026-05-10,O1041,Riverside,PP,R005,Tablet,Mobile,4,1200,4800,0.0
+2026-05-10,O1224,Night Market,Phnom Penh,R002,Laptop,Computing,4,80,320,0.05
+2026-05-04,O1007,Night Market,Phnom Penh,R002,Headphones,Accessories,3,1200,3600,0.1
+2026-05-05,O1138,Night Market,Phnom Penh,R003,Headphones,Accessories,3,1200,3600,0.0
+2026-05-16,O1234,Riverside,Siem Reap,R004,Monitor,Computing,2,500,1000,0.0
+2026-05-08,O1261,Aeon Mall,Phnom Penh,R002,Laptop,Computing,4,500,2000,0.0
+2026-05-18,O1215,Lucky Market,SR,R004,Keyboard,Accessories,3,500,1500,0.0
+2026-05-06,O1115,Riverside,PhnomPenh,R001,Headphones,Accessories,3,500,-1500,0.05
+2026-05-10,O1289,Pub Street,Sihanouk,R004,Tablet,Mobile,5,520,2600,
+2026-05-25,O1126,Lucky Market,PhnomPenh,R001,Phone,Mobile,5,500,-2500,0.1
+2026-05-01,O1193,Night Market,Sihanouk Ville,R001,Phone,Mobile,5,300,1500,0.05
+2026-05-23,O1144,Aeon Mall,PP,R005,Headphones,Accessories,3,520,1560,0.05
+2026-05-21,O1202,Aeon Mall,Sihanoukville,R004,Keyboard,Accessories,2,300,600,0.15
+2026-05-23,O1168,Pub Street,siem reap,R002,Laptop,Computing,2,300,600,0.05
+2026-05-15,O1239,Pub Street,Siem Reap,R005,Tablet,Mobile,2,520,1040,0.05
+2026-05-26,O1156,Night Market,Sihanoukville,R002,Tablet,Mobile,2,80,160,0.0
+2026-05-22,O1154,Pub Street,Phnom Penh,R004,Headphones,Accessories,5,1300,6500,0.05
+2026-05-04,O1007,Aeon Mall,PP,R002,Headphones,Accessories,3,1300,3900,0.1
+2026-05-30,O1039,Aeon Mall,PP,R006,Headphones,Accessories,2,80,160,0.0
+2026-05-15,O1026,Lucky Market,SNV,R006,Headphones,Accessories,4,80,320,0.05
+2026-05-09,O1144,Central Market,Phnom Penh,R005,Monitor,Computing,5,300,1500,0.15
+2026-05-02,O1045,Pub Street,SR,R004,Phone,Mobile,5,300,1500,0.15
+2026-05-26,O1184,Central Market,SNV,R003,Monitor,Computing,5,500,2500,0.05
+2026-05-01,O1144,Aeon Mall,siem reap,R005,Phone,Mobile,2,80,160,0.0
+2026-05-25,O1113,Riverside,siem reap,R002,Phone,Mobile,2,1200,2400,
+2026-05-01,O1181,Riverside,Sihanouk,R005,Phone,Mobile,4,1200,4800,0.05
+2026-05-20,O1113,Aeon Mall,SNV,R001,Tablet,Mobile,5,300,1500,0.1
+2026-05-02,O1012,Lucky Market,Sihanouk,R001,Monitor,Computing,3,80,240,0.0
+2026-05-11,O1155,Pub Street,PP,R006,Headphones,Accessories,4,1300,5200,
+2026-05-26,O1183,Lucky Market,Sihanouk,R004,Tablet,Mobile,3,300,9000,
+2026-05-13,O1291,Aeon Mall,Phnom penh,R005,Phone,Mobile,5,80,400,0.05
+2026-05-12,O1164,Lucky Market,Sihanoukville,R006,Keyboard,Accessories,3,520,,0.1
+2026-05-09,O1056,Night Market,Phnom Penh,R004,Headphones,Accessories,4,300,1200,
+2026-05-13,O1052,Central Market,Sihanouk,R002,Headphones,Accessories,1,80,80,0.0
+2026-05-11,O1088,Central Market,Phnom Penh,R005,Laptop,Computing,3,1200,3600,0.15
+2026-05-21,O1085,Riverside,SR,R001,Laptop,Computing,3,300,900,
+2026-05-09,O1145,Pub Street,Phnom Penh,R001,Headphones,Accessories,5,1200,6000,0.15
+2026-05-03,O1151,Night Market,SNV,R002,Laptop,Computing,1,300,300,0.0
+2026-05-10,O1204,Central Market,siem reap,R001,Keyboard,Accessories,5,520,2600,0.15
+2026-05-02,O1135,Central Market,siem reap,R002,Tablet,Mobile,5,80,400,0.1
+2026-05-26,O1278,Central Market,Sihanouk,R005,Laptop,Computing,4,1200,4800,0.15
+2026-05-19,O1121,Central Market,Siem Reap,R004,Keyboard,Accessories,1,1200,1200,
+2026-05-05,O1062,Central Market,PP,R002,Phone,Mobile,2,80,160,0.05
+2026-05-27,O1133,Pub Street,Sihanoukville,R001,Headphones,Accessories,5,520,2600,0.0
+2026-05-26,O1268,Central Market,PhnomPenh,R002,Phone,Mobile,5,1200,6000,0.0
+2026-05-19,O1052,Pub Street,Sihanouk Ville,R004,Tablet,Mobile,4,1300,5200,0.1
+2026-05-13,O1074,Riverside,SNV,R001,Headphones,Accessories,3,1300,3900,0.1
+2026-05-01,O1173,Pub Street,siem reap,R004,Keyboard,Accessories,1,300,300,0.1
+2026-05-09,O1214,Riverside,Sihanoukville,R002,Headphones,Accessories,2,520,1040,0.0
+2026-05-17,O1082,Aeon Mall,SiemReap,R002,Monitor,Computing,5,80,400,0.0
+2026-05-08,O1017,Central Market,Phnom penh,R006,Phone,Mobile,3,500,1500,0.0
+2026-05-22,O1016,Lucky Market,SiemReap,R005,Headphones,Accessories,2,520,1040,0.1
+2026-05-24,O1047,Pub Street,PhnomPenh,R001,Phone,Mobile,5,300,1500,0.1
+2026-05-21,O1210,Riverside,Phnom Penh,R004,Phone,Mobile,2,1200,2400,0.1
+2026-05-23,O1141,Central Market,siem reap,R004,Tablet,Mobile,2,520,1040,
+2026-05-04,O1004,Riverside,Sihanouk Ville,R005,Keyboard,Accessories,5,1200,6000,0.1
+2026-05-09,O1167,Pub Street,siem reap,R002,Phone,Mobile,5,300,1500,
+2026-05-13,O1164,Night Market,Phnom Penh,R006,Headphones,Accessories,3,500,1500,
+2026-05-23,O1293,Lucky Market,SR,R006,Monitor,Computing,4,1300,5200,
+2026-05-06,O1151,Aeon Mall,SR,R006,Tablet,Mobile,5,300,1500,0.05
+2026-05-12,O1115,Night Market,SiemReap,R003,Tablet,Mobile,3,1200,3600,
+2026-05-19,O1037,Central Market,Phnom Penh,R006,Headphones,Accessories,5,500,2500,0.05
+2026-05-11,O1210,Riverside,SR,R003,Keyboard,Accessories,2,80,160,0.0
+2026-05-01,O1232,Pub Street,PP,R005,Phone,Mobile,4,80,320,0.15
+2026-05-16,O1197,Aeon Mall,PP,R006,Tablet,Mobile,1,500,-500,0.0
+2026-05-21,O1128,Lucky Market,Sihanouk Ville,R003,Phone,Mobile,1,520,520,0.0
+2026-05-10,O1149,Central Market,Sihanouk Ville,R004,Keyboard,Accessories,2,500,1000,0.05
+2026-05-30,O1207,Aeon Mall,PP,R006,Phone,Mobile,2,1300,,0.0
+2026-05-13,O1131,Riverside,Sihanoukville,R005,Laptop,Computing,1,1300,1300,0.15
+2026-05-13,O1064,Riverside,SiemReap,R006,Phone,Mobile,2,1300,26000,0.0
+2026-05-22,O1267,Pub Street,Sihanouk,R004,Laptop,Computing,5,1300,6500,0.15
+2026-05-07,O1103,Pub Street,Sihanouk,R003,Keyboard,Accessories,4,500,2000,0.15
+2026-05-11,O1121,Aeon Mall,Phnom Penh,R001,Monitor,Computing,4,300,1200,0.0
+2026-05-29,O1132,Night Market,PhnomPenh,R003,Tablet,Mobile,4,80,320,0.1
+2026-05-12,O1161,Central Market,Sihanoukville,R001,Laptop,Computing,1,300,300,0.15
+2026-05-20,O1138,Night Market,Phnom penh,R003,Phone,Mobile,1,520,520,0.15
+2026-05-26,O1216,Night Market,Phnom Penh,R002,Keyboard,Accessories,1,300,300,
+2026-05-22,O1225,Lucky Market,SNV,R003,Monitor,Computing,1,1300,1300,0.15
+2026-05-30,O1250,Aeon Mall,SiemReap,R001,Laptop,Computing,3,1300,3900,
+2026-05-24,O1290,Lucky Market,Sihanouk Ville,R005,Monitor,Computing,5,80,400,0.15
+2026-05-05,O1286,Riverside,Phnom Penh,R006,Phone,Mobile,5,520,2600,0.15
+2026-05-11,O1124,Pub Street,Siem Reap,R005,Phone,Mobile,5,1300,6500,0.15
+2026-05-26,O1294,Central Market,PhnomPenh,R004,Tablet,Mobile,1,520,5200,0.0
+2026-05-18,O1282,Aeon Mall,Phnom penh,R005,Monitor,Computing,2,1300,2600,0.0
+2026-05-27,O1115,Central Market,SiemReap,R006,Keyboard,Accessories,3,1300,3900,0.0
+2026-05-11,O1182,Night Market,siem reap,R006,Laptop,Computing,1,300,300,0.15
+2026-05-04,O1131,Riverside,PP,R001,Headphones,Accessories,2,520,1040,0.15
+2026-05-02,O1064,Central Market,SR,R004,Laptop,Computing,5,1300,,0.15
+2026-05-30,O1261,Lucky Market,Sihanouk,R006,Phone,Mobile,1,520,520,0.15
+2026-05-14,O1128,Pub Street,siem reap,R003,Headphones,Accessories,2,300,600,0.1
+2026-05-27,O1281,Pub Street,Sihanouk,R002,Phone,Mobile,5,1300,6500,0.05
+2026-05-17,O1278,Night Market,Sihanouk Ville,R006,Laptop,Computing,3,1200,3600,0.15
+2026-05-22,O1274,Pub Street,Siem Reap,R005,Laptop,Computing,1,520,520,0.05
+2026-05-10,O1129,Lucky Market,Phnom penh,R002,Monitor,Computing,1,500,500,
+2026-05-28,O1115,Night Market,SNV,R002,Monitor,Computing,3,1300,3900,0.1
+2026-05-18,O1028,Aeon Mall,Sihanouk Ville,R002,Monitor,Computing,4,300,1200,
+2026-05-18,O1101,Night Market,Phnom penh,R004,Phone,Mobile,1,300,300,0.0
+2026-05-14,O1143,Riverside,SR,R002,Monitor,Computing,3,80,240,0.05
+2026-05-30,O1166,Riverside,Phnom penh,R004,Monitor,Computing,5,500,2500,0.05
+2026-05-17,O1035,Riverside,PhnomPenh,R005,Monitor,Computing,4,80,320,0.1
+2026-05-12,O1151,Lucky Market,SNV,R005,Keyboard,Accessories,1,80,80,
+2026-05-30,O1125,Aeon Mall,Sihanouk Ville,R004,Laptop,Computing,4,500,2000,0.1
+2026-05-17,O1261,Central Market,Siem Reap,R003,Keyboard,Accessories,2,500,1000,
+2026-05-18,O1004,Night Market,PP,R006,Keyboard,Accessories,2,1300,2600,0.15
+2026-05-21,O1037,Night Market,Sihanouk,R001,Headphones,Accessories,3,80,240,
+2026-05-03,O1295,Lucky Market,SiemReap,R004,Headphones,Accessories,4,520,2080,0.0
+2026-05-21,O1033,Night Market,Sihanoukville,R006,Laptop,Computing,3,1200,3600,0.0
+2026-05-10,O1225,Central Market,Siem Reap,R004,Phone,Mobile,5,300,1500,
+2026-05-10,O1074,Pub Street,Sihanouk Ville,R001,Monitor,Computing,5,300,15000,
+2026-05-18,O1044,Pub Street,Phnom penh,R002,Headphones,Accessories,5,300,1500,0.05
+2026-05-04,O1093,Night Market,Sihanoukville,R005,Headphones,Accessories,5,80,400,
+2026-05-16,O1170,Pub Street,PP,R001,Tablet,Mobile,5,80,400,
+2026-05-22,O1157,Night Market,Sihanouk,R005,Monitor,Computing,3,500,1500,0.05
+2026-05-23,O1224,Pub Street,SR,R006,Keyboard,Accessories,3,520,1560,
+2026-05-04,O1090,Night Market,Sihanoukville,R003,Phone,Mobile,5,300,1500,0.0
+2026-05-29,O1010,Riverside,Sihanoukville,R005,Monitor,Computing,4,1200,4800,
+2026-05-16,O1077,Pub Street,SR,R005,Keyboard,Accessories,3,300,900,
+2026-05-01,O1123,Riverside,Sihanouk,R005,Phone,Mobile,4,300,1200,0.05
+2026-05-24,O1248,Pub Street,PP,R004,Phone,Mobile,1,500,500,0.1
+2026-05-13,O1241,Central Market,Phnom Penh,R006,Tablet,Mobile,1,1300,1300,0.1
+2026-05-19,O1279,Riverside,PhnomPenh,R006,Headphones,Accessories,3,1200,3600,0.15
+2026-05-30,O1115,Riverside,siem reap,R003,Headphones,Accessories,4,1200,,0.05
+2026-05-03,O1264,Night Market,SR,R002,Phone,Mobile,2,500,1000,0.15
+2026-05-26,O1170,Night Market,PhnomPenh,R006,Headphones,Accessories,4,300,1200,0.05
+2026-05-02,O1066,Riverside,Sihanouk,R002,Keyboard,Accessories,5,80,400,0.05
+2026-05-17,O1208,Riverside,Sihanoukville,R006,Keyboard,Accessories,3,80,240,0.15
+2026-05-06,O1113,Central Market,Sihanouk,R005,Phone,Mobile,5,1300,6500,0.15
+2026-05-20,O1036,Lucky Market,SiemReap,R002,Laptop,Computing,1,300,300,0.05
+2026-05-20,O1050,Lucky Market,Siem Reap,R005,Monitor,Computing,1,80,80,0.0
+2026-05-29,O1221,Riverside,siem reap,R001,Keyboard,Accessories,5,520,2600,0.15
+2026-05-12,O1295,Aeon Mall,SR,R003,Headphones,Accessories,2,80,160,0.05
+2026-05-01,O1004,Riverside,Sihanoukville,R005,Laptop,Computing,4,1300,5200,0.0
+2026-05-05,O1219,Night Market,Sihanouk Ville,R003,Monitor,Computing,4,1200,4800,0.05
+2026-05-14,O1283,Riverside,SR,R003,Monitor,Computing,5,520,2600,0.15
+2026-05-24,O1071,Night Market,PP,R004,Keyboard,Accessories,2,80,160,
+2026-05-20,O1027,Lucky Market,Siem Reap,R001,Phone,Mobile,4,1200,4800,0.0
+2026-05-20,O1020,Night Market,SiemReap,R005,Keyboard,Accessories,5,500,2500,0.05
+2026-05-21,O1254,Central Market,PP,R006,Monitor,Computing,3,300,,0.05
+2026-05-20,O1087,Night Market,Phnom penh,R002,Keyboard,Accessories,1,300,300,0.15
+2026-05-13,O1103,Riverside,Phnom Penh,R001,Monitor,Computing,3,1300,3900,0.1
+2026-05-08,O1100,Central Market,Siem Reap,R003,Phone,Mobile,4,1200,4800,0.0
+2026-05-26,O1263,Pub Street,Sihanouk Ville,R006,Headphones,Accessories,4,1200,4800,0.15
+2026-05-22,O1236,Riverside,PhnomPenh,R001,Tablet,Mobile,1,520,520,0.05
+2026-05-26,O1162,Central Market,Siem Reap,R006,Tablet,Mobile,2,500,1000,0.0
+2026-05-18,O1092,Central Market,siem reap,R002,Monitor,Computing,3,300,900,0.15
+2026-05-24,O1103,Lucky Market,Sihanouk,R003,Phone,Mobile,2,300,600,0.0
+2026-05-04,O1041,Night Market,SNV,R005,Laptop,Computing,5,80,400,
+2026-05-28,O1141,Central Market,Phnom penh,R004,Phone,Mobile,5,300,1500,
+2026-05-02,O1258,Pub Street,SR,R004,Laptop,Computing,5,520,26000,0.15
+2026-05-19,O1052,Pub Street,siem reap,R002,Monitor,Computing,3,300,900,0.05
+2026-05-16,O1218,Lucky Market,siem reap,R003,Headphones,Accessories,3,520,1560,0.05
+2026-05-27,O1052,Night Market,SR,R005,Headphones,Accessories,4,300,1200,0.0
+2026-05-06,O1216,Central Market,Phnom penh,R004,Tablet,Mobile,3,1200,3600,0.05
+2026-05-02,O1111,Pub Street,Siem Reap,R004,Keyboard,Accessories,3,500,1500,0.1
+2026-05-12,O1011,Central Market,Phnom penh,R006,Monitor,Computing,2,1200,2400,0.1
+2026-05-12,O1167,Night Market,SNV,R006,Headphones,Accessories,1,520,520,0.05
+2026-05-21,O1173,Central Market,SNV,R001,Laptop,Computing,2,500,1000,0.1
+2026-05-20,O1203,Pub Street,siem reap,R006,Monitor,Computing,5,520,2600,0.05
+2026-05-22,O1129,Night Market,Sihanoukville,R002,Phone,Mobile,4,80,320,0.0
+2026-05-01,O1204,Riverside,Phnom Penh,R003,Monitor,Computing,2,80,160,0.05
+2026-05-24,O1146,Central Market,Sihanouk,R002,Monitor,Computing,2,80,,0.15
+2026-05-15,O1277,Pub Street,SNV,R002,Keyboard,Accessories,5,300,1500,
+2026-05-14,O1269,Night Market,Sihanouk Ville,R003,Headphones,Accessories,5,300,1500,0.1
+2026-05-05,O1156,Aeon Mall,PP,R003,Tablet,Mobile,4,1200,,0.15
+2026-05-10,O1005,Central Market,SR,R001,Monitor,Computing,3,300,900,0.05
+2026-05-23,O1200,Central Market,Phnom penh,R001,Headphones,Accessories,2,1200,2400,0.1
+2026-05-10,O1273,Pub Street,SR,R001,Phone,Mobile,2,500,1000,
+2026-05-16,O1097,Pub Street,PP,R001,Monitor,Computing,1,300,300,0.15
+2026-05-24,O1005,Lucky Market,PP,R001,Headphones,Accessories,2,500,1000,0.1
+2026-05-15,O1017,Pub Street,PP,R001,Tablet,Mobile,4,80,320,0.1
+2026-05-27,O1196,Aeon Mall,PP,R004,Headphones,Accessories,2,1300,2600,0.0
+2026-05-17,O1107,Central Market,siem reap,R003,Phone,Mobile,1,1300,1300,0.1
+2026-05-07,O1185,Aeon Mall,Sihanouk,R001,Phone,Mobile,4,500,,0.15
+2026-05-26,O1125,Aeon Mall,PhnomPenh,R006,Monitor,Computing,2,500,1000,
+2026-05-11,O1031,Aeon Mall,SR,R006,Monitor,Computing,1,300,300,0.1
+2026-05-26,O1225,Night Market,Phnom Penh,R006,Headphones,Accessories,3,1300,3900,0.15
+2026-05-18,O1151,Riverside,SNV,R002,Monitor,Computing,2,1200,2400,
+2026-05-30,O1284,Lucky Market,PP,R004,Tablet,Mobile,3,1200,36000,0.15
+2026-05-24,O1095,Aeon Mall,Sihanouk Ville,R005,Phone,Mobile,3,1300,3900,0.05
+2026-05-17,O1255,Riverside,Phnom penh,R003,Headphones,Accessories,3,80,240,0.05
+2026-05-06,O1017,Lucky Market,PhnomPenh,R002,Laptop,Computing,1,1200,1200,
+2026-05-23,O1132,Aeon Mall,SR,R005,Keyboard,Accessories,1,80,80,0.0
+2026-05-15,O1032,Pub Street,SNV,R003,Keyboard,Accessories,1,1200,1200,0.1
+2026-05-03,O1111,Riverside,Phnom Penh,R006,Phone,Mobile,5,520,2600,0.05
+2026-05-18,O1286,Central Market,Sihanoukville,R006,Monitor,Computing,3,1300,3900,0.05
+2026-05-26,O1093,Riverside,siem reap,R006,Phone,Mobile,5,1200,6000,0.1
+2026-05-28,O1191,Central Market,SNV,R006,Tablet,Mobile,5,300,1500,0.1
+2026-05-12,O1232,Central Market,Siem Reap,R006,Laptop,Computing,3,1200,,0.0
+2026-05-10,O1114,Lucky Market,Siem Reap,R006,Tablet,Mobile,5,1200,6000,0.0
+2026-05-15,O1183,Lucky Market,Phnom penh,R003,Monitor,Computing,2,300,600,
+2026-05-30,O1112,Night Market,Phnom penh,R004,Phone,Mobile,4,1300,5200,0.1
+2026-05-02,O1296,Central Market,Phnom Penh,R003,Tablet,Mobile,4,520,2080,
+2026-05-30,O1006,Night Market,SNV,R001,Tablet,Mobile,5,80,400,0.05
+2026-05-05,O1026,Night Market,SNV,R004,Monitor,Computing,5,1200,6000,0.05
+2026-05-05,O1173,Aeon Mall,Siem Reap,R005,Headphones,Accessories,3,80,240,0.05
+2026-05-16,O1287,Lucky Market,SiemReap,R006,Monitor,Computing,2,1200,2400,0.0
+2026-05-09,O1221,Pub Street,Sihanoukville,R001,Keyboard,Accessories,4,520,2080,0.0
+2026-05-25,O1157,Lucky Market,SiemReap,R005,Phone,Mobile,4,80,320,0.05
+2026-05-25,O1044,Aeon Mall,Sihanoukville,R002,Monitor,Computing,2,500,,0.15
+2026-05-16,O1012,Pub Street,PP,R002,Monitor,Computing,5,500,2500,0.0
+2026-05-13,O1299,Night Market,Sihanoukville,R003,Phone,Mobile,1,500,500,0.15
+2026-05-21,O1005,Aeon Mall,siem reap,R006,Keyboard,Accessories,3,80,,0.05
+2026-05-13,O1261,Night Market,Phnom penh,R004,Monitor,Computing,5,80,400,0.0
+2026-05-02,O1127,Riverside,siem reap,R004,Headphones,Accessories,2,80,160,0.05
+2026-05-17,O1142,Aeon Mall,Sihanouk Ville,R004,Laptop,Computing,5,500,2500,0.05
+2026-05-03,O1196,Riverside,Sihanouk,R004,Phone,Mobile,5,300,1500,0.15
+2026-05-18,O1068,Lucky Market,Sihanouk,R005,Monitor,Computing,2,300,600,0.05
+2026-05-14,O1075,Night Market,Sihanouk,R003,Laptop,Computing,5,1200,6000,0.05
+2026-05-24,O1016,Pub Street,SiemReap,R003,Headphones,Accessories,3,300,900,
+2026-05-20,O1137,Riverside,Sihanouk,R005,Phone,Mobile,2,1300,,0.05
+2026-05-17,O1241,Night Market,Sihanouk Ville,R002,Headphones,Accessories,4,520,2080,0.0
+2026-05-30,O1139,Central Market,PP,R002,Laptop,Computing,2,520,1040,0.15
+2026-05-29,O1127,Central Market,Siem Reap,R005,Keyboard,Accessories,4,1300,5200,
+2026-05-18,O1269,Night Market,Sihanoukville,R005,Laptop,Computing,4,520,2080,
+2026-05-18,O1203,Night Market,PhnomPenh,R005,Keyboard,Accessories,1,300,300,0.1
+2026-05-15,O1086,Central Market,Siem Reap,R006,Monitor,Computing,2,520,1040,0.0
+2026-05-06,O1300,Night Market,Sihanouk,R004,Headphones,Accessories,3,520,,0.05
+2026-05-29,O1233,Aeon Mall,siem reap,R006,Keyboard,Accessories,2,1300,2600,0.1
+2026-05-03,O1269,Night Market,SR,R004,Monitor,Computing,4,80,320,0.05
+2026-05-06,O1075,Lucky Market,Sihanoukville,R004,Tablet,Mobile,3,1300,3900,0.0
+2026-05-29,O1068,Lucky Market,Phnom penh,R001,Headphones,Accessories,4,520,20800,0.05
+2026-05-07,O1244,Central Market,SiemReap,R001,Monitor,Computing,5,80,400,
+2026-05-27,O1107,Aeon Mall,PP,R001,Keyboard,Accessories,3,80,240,
+2026-05-10,O1170,Aeon Mall,Phnom Penh,R004,Phone,Mobile,2,1300,2600,
+2026-05-26,O1288,Lucky Market,siem reap,R001,Laptop,Computing,3,500,1500,0.15
+2026-05-27,O1282,Aeon Mall,SiemReap,R002,Laptop,Computing,3,500,1500,
+2026-05-02,O1056,Riverside,Sihanoukville,R004,Keyboard,Accessories,5,1300,6500,
+2026-05-19,O1182,Lucky Market,SNV,R005,Keyboard,Accessories,4,520,2080,0.1
+2026-05-07,O1001,Aeon Mall,PhnomPenh,R006,Laptop,Computing,2,1200,2400,
+2026-05-26,O1109,Aeon Mall,Sihanouk,R006,Tablet,Mobile,3,80,240,0.0
+2026-05-04,O1171,Pub Street,Siem Reap,R002,Phone,Mobile,3,500,1500,0.0
+2026-05-21,O1070,Central Market,PhnomPenh,R005,Tablet,Mobile,4,520,2080,
+2026-05-24,O1162,Riverside,Sihanoukville,R002,Monitor,Computing,3,500,1500,0.1
+2026-05-13,O1274,Lucky Market,SNV,R002,Monitor,Computing,1,500,500,0.15
+2026-05-03,O1255,Lucky Market,SiemReap,R003,Phone,Mobile,5,500,2500,0.05
+2026-05-30,O1048,Central Market,Sihanoukville,R004,Monitor,Computing,2,300,600,0.1
+2026-05-25,O1168,Lucky Market,PP,R002,Keyboard,Accessories,1,520,520,0.1
+2026-05-30,O1023,Night Market,Sihanoukville,R003,Headphones,Accessories,1,80,80,
+2026-05-25,O1160,Night Market,Phnom penh,R002,Phone,Mobile,3,500,1500,0.1
+2026-05-05,O1081,Pub Street,Phnom Penh,R005,Monitor,Computing,5,80,400,0.05
+2026-05-23,O1146,Riverside,PP,R001,Tablet,Mobile,5,500,2500,0.0
+2026-05-04,O1197,Aeon Mall,PhnomPenh,R004,Phone,Mobile,5,1200,6000,0.1
+2026-05-10,O1171,Lucky Market,Sihanoukville,R004,Monitor,Computing,2,80,160,0.15
+2026-05-10,O1239,Central Market,PP,R002,Monitor,Computing,3,500,1500,0.1
+2026-05-15,O1250,Aeon Mall,PhnomPenh,R001,Tablet,Mobile,4,520,2080,
+2026-05-05,O1261,Aeon Mall,Siem Reap,R003,Monitor,Computing,1,500,500,
+2026-05-08,O1281,Lucky Market,SiemReap,R001,Tablet,Mobile,2,1300,2600,0.1
+2026-05-18,O1121,Lucky Market,Sihanoukville,R006,Keyboard,Accessories,5,520,2600,0.0
+2026-05-27,O1228,Lucky Market,SiemReap,R001,Monitor,Computing,1,1300,1300,0.15
+2026-05-21,O1032,Aeon Mall,PP,R005,Keyboard,Accessories,1,300,300,
+2026-05-19,O1229,Lucky Market,Phnom penh,R003,Monitor,Computing,3,520,1560,
+2026-05-01,O1262,Central Market,Phnom penh,R001,Tablet,Mobile,5,80,,0.0
+2026-05-28,O1145,Aeon Mall,PhnomPenh,R006,Monitor,Computing,4,1300,5200,
+2026-05-07,O1089,Central Market,PP,R005,Headphones,Accessories,3,520,1560,0.05
+2026-05-01,O1037,Night Market,PP,R006,Headphones,Accessories,4,300,1200,0.15
+2026-05-29,O1218,Riverside,PhnomPenh,R005,Headphones,Accessories,5,520,2600,0.0
+2026-05-19,O1256,Night Market,Phnom penh,R004,Monitor,Computing,5,500,,0.1
+2026-05-04,O1298,Central Market,Sihanoukville,R002,Keyboard,Accessories,5,500,2500,0.0
+2026-05-08,O1242,Night Market,Sihanoukville,R006,Keyboard,Accessories,5,1200,6000,0.0
+2026-05-16,O1233,Riverside,siem reap,R004,Tablet,Mobile,3,500,1500,0.1
+2026-05-24,O1289,Pub Street,PhnomPenh,R005,Phone,Mobile,5,80,400,0.0
