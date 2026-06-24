@@ -5,7 +5,7 @@ An automated data pipeline built in Python to clean, transform, and aggregate me
 ⚡ What the Pipeline Achieves
 
 - Fixes Messy Data: Automatically removes duplicate rows, trims accidental text spaces, and fills empty numeric fields safely to protect database totals.
-- Solves Logging Typos: Uses custom conditional logic to automatically fix point-of-sale data entry errors (such as remapping misplaced Pub Street sales data back to Siem Reap).
+- Solves Logging Typos: Uses custom conditional logic to automatically fix point-of-sale data entry errors (such as remapping misplaced Pub Street sales data from Phnom Penh back to Siem Reap).
 - Tracks Team Performance: Compresses 520 rows of random data into a clear sales representative map, highlighting top earners and exposing margin profit leakage from over-discounting.
 - Monitors Product Concentration: Calculates the exact revenue weight and volume share for each product category, ensuring the business faces zero inventory risk.
 
@@ -29,7 +29,7 @@ The pipeline automatically processes your raw .csv database log and exports the 
 
 2. Verify Your Python Terminal Workspace
 
-- Open the built-in VS Code terminal panel by pressing the `Ctrl + `` keys together (or by selecting Terminal > New Terminal from the top menu options).
+- Open the built-in VS Code terminal panel by selecting Terminal > New Terminal from the top menu options.
 - Install the required open-source data processing libraries directly inside the terminal window: pip install pandas openpyxl numpy
 
 3. Run the Automation Script
